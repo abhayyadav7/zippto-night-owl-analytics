@@ -1,0 +1,14 @@
+**
+!app.py
+!api.py
+!requirements*.txt
+!models.txt
+!src/*.py
+!.streamlit/config.toml
+!workbench.py
+!run.py
+!sql/*.sql
+!outputs/*.csv
+!outputs/answers.xlsx
+!reports/*.md
+!reports/*.pdf

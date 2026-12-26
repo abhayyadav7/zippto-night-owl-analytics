@@ -1,0 +1,7 @@
+-r models.txt
+-r requirements-api.txt
+xgboost
+lightgbm
+shap
+sentence-transformers
+faiss-cpu

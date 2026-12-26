@@ -1,0 +1,25 @@
+Issue,Affected,Before,Fix,After
+Exact copies,1133,340249,Distinct full rows,339116
+Repeated IDs,2569,339116,"Prefer app, then source timestamp",336547
+Test,900,336547,Exclude test flag,335647
+Refund events,10005,335647,Separate by original ID,325642
+Other statuses,8661,325642,Exclude cancellations,316981
+City variants,102359,340249,"Normalize case, spaces and aliases",340249
+UTC,102224,340249,Convert to IST,340249
+customers key,0,42000,Unique and present,42000
+customers FK,917,340249,Exclude unmatched QA rows,339332
+assignment key,0,42000,Unique and present,42000
+assignment FK,917,340249,Exclude unmatched QA rows,339332
+stores key,0,28,Unique and present,28
+stores FK,0,340249,Exclude unmatched QA rows,340249
+riders key,0,240,Unique and present,240
+riders FK,0,340249,Exclude unmatched QA rows,340249
+hourly key,0,24,Unique and present,24
+events key,0,336547,Unique and present,336547
+refunds key,0,10005,Unique and present,10005
+raw.promo_code,280899,340249,Optional or undelivered,340249
+raw.delivered_minutes,18921,340249,Optional or undelivered,340249
+Unlinked refunds,0,10005,"Keep separately, omit from GMV",10005
+Conflicting duplicate fields,0,336547,Stop on conflicts,336547
+Delivery and customer city mismatch,0,316981,Stop on conflicts,316981
+Invalid refund amount,0,10005,Stop on conflicts,10005

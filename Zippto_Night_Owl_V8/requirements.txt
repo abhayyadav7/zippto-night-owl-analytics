@@ -1,0 +1,16 @@
+streamlit>=1.69,<2
+duckdb>=1.4,<2
+pandas>=2.2,<3
+numpy
+pyarrow
+plotly>=6
+scipy
+reportlab
+pytest
+sqlglot>=28
+requests
+polars
+pydantic>=2
+psutil
+xlsxwriter
+pypdf

@@ -1,0 +1,20 @@
+services:
+  dashboard:
+    environment:
+      ZIP_PTO_OFFLINE: ${ZIP_PTO_OFFLINE:-0}
+    build: .
+    ports: ["127.0.0.1:8501:8501"]
+  api:
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+    profiles: ["api"]
+    build:
+      context: .
+      args:
+        OPTIONAL: api
+    command: ["python","-m","uvicorn","api:app","--host","0.0.0.0","--port","8000"]
+    environment:
+      ZIP_PTO_API_TOKEN: ${ZIP_PTO_API_TOKEN:-}
+      API_DOCS: "1"
+    volumes: ["./private:/app/private:ro"]
+    ports: ["127.0.0.1:8000:8000"]

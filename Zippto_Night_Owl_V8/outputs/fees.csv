@@ -1,0 +1,3 @@
+experiment_group,orders,waived,minimum_fee,maximum_fee,average_fee
+control,13589,0,25,25,25
+free_delivery,15754,15754,0,0,0

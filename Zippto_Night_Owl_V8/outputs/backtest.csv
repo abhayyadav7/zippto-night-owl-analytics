@@ -1,0 +1,21 @@
+city,model,daily_MAE,daily_RMSE,WAPE_pct,fold_targets,coverage_trials,one_week_coverage_pct,selected
+Bengaluru,Seasonal naive,14.91836735,18.86093036,8.640661939,14,3,100,False
+Bengaluru,Expanding weekday mean,15.27045675,19.15850866,8.844590791,14,3,100,False
+Bengaluru,3-week moving average,13.14285714,16.96047158,7.612293144,14,3,100,True
+Bengaluru,Exponential smoothing,14.02510759,17.79474443,8.123289267,14,3,100,False
+Bengaluru,Weekday trend regression,13.75001388,17.00455263,7.963956032,14,3,66.66666667,False
+Gurugram,Seasonal naive,8.642857143,10.83785881,9.403797047,14,3,66.66666667,False
+Gurugram,Expanding weekday mean,7.439601555,9.356057054,8.094603668,14,3,66.66666667,False
+Gurugram,3-week moving average,7.557823129,9.547351855,8.223233781,14,3,100,False
+Gurugram,Exponential smoothing,7.423954939,9.389437897,8.077579483,14,3,66.66666667,True
+Gurugram,Weekday trend regression,9.756365403,12.11152862,10.61534151,14,3,100,False
+Hyderabad,Seasonal naive,9.428571429,11.68899709,10.80070134,14,3,100,False
+Hyderabad,Expanding weekday mean,8.698688047,10.94142197,9.964598814,14,3,66.66666667,False
+Hyderabad,3-week moving average,8.744897959,10.68233331,10.01753361,14,3,100,False
+Hyderabad,Exponential smoothing,8.215384163,10.38690124,9.410960234,14,3,100,True
+Hyderabad,Weekday trend regression,9.399902818,11.26895921,10.76786062,14,3,66.66666667,False
+Mumbai,Seasonal naive,14.76530612,18.56510881,9.344526962,14,3,66.66666667,False
+Mumbai,Expanding weekday mean,13.80646259,17.35556014,8.737703154,14,3,100,True
+Mumbai,3-week moving average,13.94897959,17.67208876,8.827897966,14,3,100,False
+Mumbai,Exponential smoothing,13.81495314,17.26870677,8.743076577,14,3,100,False
+Mumbai,Weekday trend regression,19.74058031,24.00791636,12.49323133,14,3,66.66666667,False

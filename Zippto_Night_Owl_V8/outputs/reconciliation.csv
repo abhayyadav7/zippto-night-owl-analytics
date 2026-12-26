@@ -1,0 +1,5 @@
+metric,reference,computed,delta
+Raw,340249,340249,0
+Delivered,316981,316981,0
+Exact duplicates,1133,1133,0
+Explicit UTC,102224,102224,0
