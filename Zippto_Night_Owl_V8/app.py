@@ -59,7 +59,7 @@ elif page == "Operations":
     st.sidebar.divider()
     st.sidebar.subheader("Filter results")
     if st.sidebar.toggle(
-        "Use offline summaries", value=os.getenv("ZIP_PTO_OFFLINE") == "1"
+        "Use offline summaries", value=os.getenv("ZIP_PTO_OFFLINE", "1") == "1"
     ):
         offline(st)
         st.stop()
